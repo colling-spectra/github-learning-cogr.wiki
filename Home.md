@@ -4,5 +4,3 @@
 [[Justification for using Plan|Why we went with a Plan section on our README]]
 
 [#1234](//github.com/user/project/issues/1234)
-
-[[#1]]
