@@ -5,4 +5,4 @@
 
 [#1234](//github.com/user/project/issues/1234)
 
-#1
+[#1]
